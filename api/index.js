@@ -10,7 +10,7 @@ const MAIL_READY = Boolean(SMTP_USER && SMTP_PASS && MAIL_TO)
 
 const ALLOWED_ORIGINS = (
   process.env.CORS_ORIGINS ??
-  'https://shibu-patil.github.io,http://localhost:5173,http://127.0.0.1:5173'
+  'https://shibu-patil.github.io,https://subhashreecommunications.com,https://www.subhashreecommunications.com,http://localhost:5173,http://127.0.0.1:5173'
 )
   .split(',')
   .map((origin) => origin.trim())
